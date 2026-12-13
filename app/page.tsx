@@ -30,9 +30,6 @@ const IMAGES = {
   gallery4: "https://jrphapxnjpcepsecfsoe.supabase.co/storage/v1/object/sign/fotos/IMG-20251215-WA0008.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV9jNDJiMjQ5Yy00YjhhLTQ5ZDAtOTJmMC1iNjlkMmI2MjFhODUiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJmb3Rvcy9JTUctMjAyNTEyMTUtV0EwMDA4LmpwZyIsImlhdCI6MTc2NTgxMjA0MSwiZXhwIjoxNzk3MzQ4MDQxfQ.MAs_yltvXTG-aUyWCRTE1J2sm76C9g3Jf3QufEckd2w",
   gallery5: "https://jrphapxnjpcepsecfsoe.supabase.co/storage/v1/object/sign/fotos/IMG-20251215-WA0006.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV9jNDJiMjQ5Yy00YjhhLTQ5ZDAtOTJmMC1iNjlkMmI2MjFhODUiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJmb3Rvcy9JTUctMjAyNTEyMTUtV0EwMDA2LmpwZyIsImlhdCI6MTc2NTgxMjA1MywiZXhwIjoxNzk3MzQ4MDUzfQ.SnakkuB9T5IJq58wgYWYuc9omfpYNRkP-6fPRYi8K0E",
   gallery6: "https://jrphapxnjpcepsecfsoe.supabase.co/storage/v1/object/sign/fotos/IMG-20251215-WA0005.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV9jNDJiMjQ5Yy00YjhhLTQ5ZDAtOTJmMC1iNjlkMmI2MjFhODUiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJmb3Rvcy9JTUctMjAyNTEyMTUtV0EwMDA1LmpwZyIsImlhdCI6MTc2NTgxMjA2MywiZXhwIjoxNzk3MzQ4MDYzfQ.NPLyg7dlNmvwhzQ8t6Nww-9Xjj2x-F8HbfXoQQoKuWs",
-  verticalEco: "https://jrphapxnjpcepsecfsoe.supabase.co/storage/v1/object/sign/fotos/vertcal-eco.webp?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV9jNDJiMjQ5Yy00YjhhLTQ5ZDAtOTJmMC1iNjlkMmI2MjFhODUiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJmb3Rvcy92ZXJ0Y2FsLWVjby53ZWJwIiwiaWF0IjoxNzY1NDY4Mjk5LCJleHAiOjE3OTcwMDQyOTl9.bHHlaj89iCcg6QLFo02fcCfZQ-2_ITuXoX9XART00sU",
-  canopyEco: "https://jrphapxnjpcepsecfsoe.supabase.co/storage/v1/object/sign/fotos/canopy-eco.webp?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV9jNDJiMjQ5Yy00YjhhLTQ5ZDAtOTJmMC1iNjlkMmI2MjFhODUiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJmb3Rvcy9jYW5vcHktZWNvLndlYnAiLCJpYXQiOjE3NjU0NjgzMTQsImV4cCI6MTc5NzAwNDMxNH0.H_T1TBuE6rJz4cEVe-y6N0ts7jhBGRCYlUCvvYarrrY",
-  ecoglide: "https://jrphapxnjpcepsecfsoe.supabase.co/storage/v1/object/sign/fotos/foto-eco-ofic.jpg?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV9jNDJiMjQ5Yy00YjhhLTQ5ZDAtOTJmMC1iNjlkMmI2MjFhODUiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJmb3Rvcy9mb3RvLWVjby1vZmljLmpwZyIsImlhdCI6MTc2NTgxMzgzOCwiZXhwIjoxNzk3MzQ5ODM4fQ.6OB1D8_tmuNz6LKBVie-WT2N_0Nu7XXrU4Q6j4ipews",
   skyline: "https://jrphapxnjpcepsecfsoe.supabase.co/storage/v1/object/sign/fotos/skyline-oficina.webp?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV9jNDJiMjQ5Yy00YjhhLTQ5ZDAtOTJmMC1iNjlkMmI2MjFhODUiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJmb3Rvcy9za3lsaW5lLW9maWNpbmEud2VicCIsImlhdCI6MTc2NTM3OTE3MCwiZXhwIjoxNzk2OTE1MTcwfQ.GDBP76-wL0YKrv_KxN_rXuUkZG0zvzjK_-IGCoRtT04",
   ama: "https://mmlbslwljvmscbgsqkkq.supabase.co/storage/v1/object/public/Fotos/oficina-ama-cr.jpeg",
   poas: "https://jrphapxnjpcepsecfsoe.supabase.co/storage/v1/object/sign/fotos/poas-adventure-park.webp?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV9jNDJiMjQ5Yy00YjhhLTQ5ZDAtOTJmMC1iNjlkMmI2MjFhODUiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJmb3Rvcy9wb2FzLWFkdmVudHVyZS1wYXJrLndlYnAiLCJpYXQiOjE3NjUzNzkxMjUsImV4cCI6MTc5NjkxNTEyNX0.WCytgZ_KWoXIcKDfqlptpaRY2LlodAlMrT-IJlzvuLg",
@@ -59,7 +56,6 @@ const CONTACT = {
 // Un parque sin correo no aparece en la sección "¿Consultas sobre tus fotos?".
 const OFFICE_EMAILS: Record<string, string> = {
   ama: "amaphotos@orostudioscr.com",
-  ecoglide: "ecoglidephotos@orostudioscr.com",
   skyline: "skylinephotos@orostudioscr.com",
   blackstallion: "bs@orostudioscr.com",
   attica: "acphotos@orostudioscr.com",
@@ -112,7 +108,7 @@ const translations = {
           id: "parks",
           icon: "Camera",
           title: "Parques de Aventura",
-          description: "Servicio fotográfico especializado con +20 años de experiencia. Operamos en 4 parques con personal permanente.",
+          description: "Servicio fotográfico especializado con +20 años de experiencia. Operamos en 5 parques con personal permanente.",
           badge: "Especialidad #1",
         },
         {
@@ -248,14 +244,6 @@ const translations = {
         status: "active",
         since: "Oficina permanente",
         description: "La naturaleza y la aventura se fusionan en cada toma. Revive tu recorrido por los cañones y cascadas con fotografías profesionales.",
-      },
-      {
-        id: "ecoglide",
-        name: "Ecoglide Arenal Park",
-        location: "La Fortuna de San Carlos",
-        status: "active",
-        since: "Oficina permanente",
-        description: "Capturamos la emoción pura del canopy entre el verde intenso del Volcán Arenal.",
       },
       {
         id: "skyline",
@@ -489,7 +477,7 @@ const translations = {
           id: "parks",
           icon: "Camera",
           title: "Adventure Parks",
-          description: "Specialized photography service with +20 years of experience. We operate in 4 parks with permanent staff.",
+          description: "Specialized photography service with +20 years of experience. We operate in 5 parks with permanent staff.",
           badge: "Specialty #1",
         },
         {
@@ -625,14 +613,6 @@ const translations = {
         status: "active",
         since: "Permanent office",
         description: "Nature and adventure merge in every shot. Relive your journey through the canyons and waterfalls with professional photographs.",
-      },
-      {
-        id: "ecoglide",
-        name: "Ecoglide Arenal Park",
-        location: "La Fortuna de San Carlos",
-        status: "active",
-        since: "Permanent office",
-        description: "We capture the pure emotion of the canopy among the intense green of Arenal Volcano.",
       },
       {
         id: "skyline",
@@ -1119,7 +1099,6 @@ export default function Home() {
   const t = translations[lang];
 
   const parkImages: Record<string, string> = {
-    ecoglide: IMAGES.ecoglide,
     skyline: IMAGES.skyline,
     ama: IMAGES.ama,
     poas: IMAGES.poas,
@@ -1493,13 +1472,13 @@ export default function Home() {
               </div>
             </div>
 
-            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            <div className="flex flex-wrap justify-center gap-5">
               {activeParks.map((park) => {
                 const photo = parkImages[park.id];
                 return (
                   <article
                     key={park.id}
-                    className="group relative bg-zinc-900 border border-zinc-800 rounded-2xl overflow-hidden hover:border-orange-500/40 transition-all duration-300 hover:-translate-y-1"
+                    className="group relative w-full sm:w-[calc(50%-0.625rem)] lg:w-[calc((100%-2.5rem)/3)] bg-zinc-900 border border-zinc-800 rounded-2xl overflow-hidden hover:border-orange-500/40 transition-all duration-300 hover:-translate-y-1"
                   >
                     <div className="relative aspect-[4/3] overflow-hidden bg-zinc-800">
                       {photo ? (
@@ -1740,8 +1719,8 @@ export default function Home() {
                   </div>
                 </div>
                 <div className="grid grid-cols-2 gap-4">
-                  <img src={IMAGES.verticalEco} alt="Canopy" className="rounded-2xl w-full aspect-[3/4] object-cover" />
-                  <img src={IMAGES.canopyEco} alt="Adventure" className="rounded-2xl w-full aspect-[3/4] object-cover mt-8" />
+                  <img src={IMAGES.hero} alt="Canopy" loading="lazy" decoding="async" className="rounded-2xl w-full aspect-[3/4] object-cover" />
+                  <img src={IMAGES.gallery1} alt="Adventure" loading="lazy" decoding="async" className="rounded-2xl w-full aspect-[3/4] object-cover mt-8" />
                 </div>
               </div>
 
@@ -2120,9 +2099,9 @@ export default function Home() {
               <p className="text-zinc-400 mt-4 max-w-2xl mx-auto">{t.photoSupport.text}</p>
             </div>
 
-            <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 reveal">
+            <ul className="flex flex-wrap justify-center gap-4 reveal">
               {photoSupportParks.map((park) => (
-                <li key={park.id}>
+                <li key={park.id} className="w-full sm:w-[calc(50%-0.5rem)] lg:w-[calc((100%-2rem)/3)]">
                   <a
                     href={`mailto:${park.email}?subject=${encodeURIComponent(`${t.photoSupport.mailSubject} - ${park.name}`)}`}
                     className="flex items-start gap-4 h-full bg-zinc-900 border border-zinc-800 rounded-xl p-5 hover:border-orange-500/40 transition-colors group"

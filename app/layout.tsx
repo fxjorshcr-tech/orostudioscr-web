@@ -80,7 +80,7 @@ const jsonLd = {
   url: SITE_URL,
   description:
     "Fotografía profesional para parques de aventura, bodas y eventos, además de páginas web, redes sociales y producción de contenido.",
-  telephone: "+506 6175-2273",
+  telephone: "+506 6002-6555",
   email: "gerencia@orostudioscr.com",
   parentOrganization: { "@type": "Organization", name: "Grupo Oroz CR" },
   address: {

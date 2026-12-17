@@ -44,9 +44,9 @@ const IMAGES = {
 // CONTACT (single source of truth)
 // ============================================
 const CONTACT = {
-  phoneDisplay: "+506 6175-2273",
-  phoneHref: "tel:+50661752273",
-  whatsapp: "https://wa.me/50661752273",
+  phoneDisplay: "+506 6002-6555",
+  phoneHref: "tel:+50660026555",
+  whatsapp: "https://wa.me/50660026555",
   email: "gerencia@orostudioscr.com",
   instagram: "https://www.instagram.com/orostudioscr",
   facebook: "https://www.facebook.com/orostudioscr",
